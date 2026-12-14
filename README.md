@@ -23,3 +23,8 @@ Type a number to read a section, `a` to read everything,
 ## Note
 Code written with debbuging AI assistance. This program presents a philosophical
 argument and does not diagnose plant disease.
+## Sample Output
+
+```text
+Paste your terminal output here
+```
