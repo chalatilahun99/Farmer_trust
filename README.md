@@ -1,36 +1,40 @@
-```text
-Paste y```text
-Choose: t
 
-========================================================================
-SHOULD THE FARMER RELY ON THIS ADVICE?
-========================================================================
-Answer three questions about a phone advice tool.
 
-Is there local evidence that it works on crops like yours? (y/n): y
-Does it say clearly when it is unsure? (y/n): n
-Is a person or institution responsible for its mistakes? (y/n): y
+# Whom Should a Farmer Trust?
 
-Reliance is NOT yet justified:
-- It does not communicate uncertainty.
-Check more leaves or ask an experienced grower before any costly step.
+A philosophy and Python project about trust in machine advice. It asks whether a farmer should believe an app that diagnoses coffee leaf disease, using the situation of coffee farmers in Gindeberet, Oromia, Ethiopia. Built by Chala Tilahun Kebaba.
 
-1. Summary and research proposal
-2. Why this question matters to me
-3. Research questions
-4. Philosophical background: testimony
-5. Why a machine is not just a silent witness
-6. My position: three conditions
-7. Language and trust: Afaan Oromo
-8. Moral responsibility for a lost harvest
-9. Objections and replies
-10. Fieldwork protocol
-11. Limits, skills and references
-  a. Read the whole proposal
-  t. Try the three-condition test
-  q. Quit
-Choose: q
-Thank you for reading.
-```our terminal output here
-```
+## The question
 
+When a machine tells a farmer that a leaf is diseased, what makes that advice worth trusting? The project compares the machine's advice with the farmer's own experience and the knowledge of other people in the community, and looks at when each one should count more.
+
+## Project document
+
+[Read the project (PDF)](WRITE-THE-PDF-FILE-NAME-HERE.pdf)
+
+Written in [write the month and year you wrote it].
+
+## What the program does
+
+- A Python program that [write one sentence on what your program does, for example: compares machine advice with farmer judgment in example cases]
+- Shows how the answer changes when the machine is uncertain or wrong
+
+## How to run
+
+1. Install Python 3.
+2. Run `python NAME-OF-YOUR-PYTHON-FILE.py`
+
+## What I am learning from it
+
+- How to turn a philosophical question about trust and evidence into a clear argument
+- Why a confident answer from a machine is not the same as a reliable one
+- How technology for farmers needs to respect local knowledge
+- How to connect writing and code in one project
+
+## Technologies
+
+Python, philosophy of knowledge and trust
+
+## Note
+
+This is a student project made for learning.
